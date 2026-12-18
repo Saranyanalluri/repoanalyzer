@@ -1,4 +1,4 @@
-# RepoReady
+# RepoAnalyzer
 
 **A GitHub repository health checker with a transparent scoring rubric and a prioritized improvement list.**
 
@@ -7,7 +7,7 @@
 ![Plotly](https://img.shields.io/badge/Plotly-charts-3F4F75?logo=plotly&logoColor=white)
 ![GitHub REST API](https://img.shields.io/badge/GitHub-REST%20API-181717?logo=github&logoColor=white)
 
-RepoReady takes a GitHub repository URL, reads the default branch through GitHub's REST API, and turns seven checks into a score out of 105, a letter grade, and an explanation of each deduction. The Streamlit dashboard covers documentation, repository structure, test conventions, dependency manifests, and possible hardcoded credentials.
+RepoAnalyzer takes a GitHub repository URL, reads the default branch through GitHub's REST API, and turns seven checks into a score out of 105, a letter grade, and an explanation of each deduction. The Streamlit dashboard covers documentation, repository structure, test conventions, dependency manifests, and possible hardcoded credentials.
 
 Reviewing an unfamiliar repository often starts with the same questions. Can I set it up? Where are the tests? Is there a license? RepoReady gathers those signals in one place and shows exactly how they affect the score.
 
